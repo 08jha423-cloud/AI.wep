@@ -1,0 +1,42 @@
+
+        #uploadedImage {
+            max-width: 250px;
+            cursor: pointer;
+            border-radius: 30px;
+        }
+
+        body {
+            background-color: rgb(198, 230, 243);
+            font-family: Arial, Helvetica, sans-serif;
+            align-items: center;
+            padding-top: 30px;
+        }
+
+        #imageInput {
+            cursor: pointer;
+        }
+
+       #label-container {
+        font-family: Arial;
+        font-size: 16px;
+        margin: 10px auto;
+
+       }
+ 
+       h1 {
+        font-weight: 500;
+        text-shadow: 2px 2px 0 dodgerblue;
+        text-align: center;
+       }
+
+       h2 {
+        font-size: 15px;
+       }
+
+       #label-container div:hover {
+        font-size: 24px;
+        background-color: pink;
+        display: inline;
+}
+
+
